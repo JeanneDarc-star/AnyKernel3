@@ -5,6 +5,7 @@
 # global properties
 properties() { '
 kernel.string=Never goes how you thought it would go But this world is a broken home..
+kernel.string=PrimaExT4 Kernel by JeanneDarc @Kroniczz
 do.devicecheck=1
 do.modules=0
 do.systemless=1
@@ -12,6 +13,10 @@ do.cleanup=1
 do.cleanuponabort=0
 device.name1=earth
 device.name2=aether
+
+device.name3=earth_p
+device.name4=
+device.name5=
 supported.versions=
 supported.patchlevels=
 supported.vendorpatchlevels=
